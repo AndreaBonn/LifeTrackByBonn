@@ -4,7 +4,9 @@
 
 **La tua salute, tutto in un posto**
 
-[![Apri l'App](https://img.shields.io/badge/APRI_LIFE_TRACKER-4285F4?style=for-the-badge&logo=google-chrome&logoColor=white&labelColor=1a73e8)](https://personal-health-by-bonn.web.app)
+[![Apri l'App](https://img.shields.io/badge/APRI_LIFE_TRACKER-4285F4?style=for-the-badge&logo=google-chrome&logoColor=white&labelColor=1a73e8)](https://personal-health-by-bonn.web.app) &nbsp; [![Prova la Demo](https://img.shields.io/badge/PROVA_LA_DEMO-14957F?style=for-the-badge&logo=googlechrome&logoColor=white)](https://personal-health-by-bonn.web.app)
+
+<sub>Senza registrazione: apri l'app e tocca <b>Prova la demo</b> nella schermata di accesso.</sub>
 
 Installabile come app &nbsp;·&nbsp; Sincronizzazione cloud &nbsp;·&nbsp; Funziona offline
 
@@ -90,6 +92,10 @@ Life Tracker è pensato per chi vuole:
 ---
 
 ## Come si usa
+
+### Provala prima, senza account
+
+Vuoi capire se Life Tracker fa per te prima di registrarti? Apri **[personal-health-by-bonn.web.app](https://personal-health-by-bonn.web.app)** e tocca **Prova la demo** nella schermata di accesso. Trovi l'app completa con dati di esempio: peso, sonno, allenamenti, pasti, medicine, insight. Puoi aggiungere, modificare e cancellare quello che vuoi. Nulla esce dalla scheda del browser e tutto sparisce quando la chiudi. Se ti convince, esci dalla demo e crea il tuo account.
 
 ### Registrazione
 
