@@ -179,7 +179,7 @@ There is no public roadmap: to vote for a feature, open an issue or add a thumbs
 - [ ] Social features (friends, challenges)
 - [ ] Wearable device integration (Fitbit, Garmin, etc.)
 
-Already available: light and dark theme, cross-metric insights, CSV import, and AI assistants through [LifeTracker MCP](./USER_GUIDE.md#16-life-tracker-and-ai-assistants-mcp).
+Already available: light and dark theme, cross-metric insights, CSV import, and AI assistants through [LifeTracker MCP](./USER_GUIDE.md#16-life-tracker-and-ai-assistants-mcp) (an experimental example, built for personal use).
 
 **Want to vote?** Open an issue or contact me!
 

@@ -143,6 +143,8 @@ Hai dati in un'altra app? Usa **Importa uno storico** nella scheda Parametri Vit
 
 Una funzione avanzata e facoltativa. **LifeTracker MCP** è un piccolo programma che gira sul tuo computer e permette a un assistente AI compatibile con MCP (Claude Code, Claude Desktop e altri) di rispondere a domande sui tuoi dati di Life Tracker: "com'è andata la pressione questo mese?", "quali medicine ho preso questa settimana?".
 
+> **Stato: esempio, sviluppato per uso personale.** LifeTracker MCP è nato per collegare Life Tracker al mio assistente personale e per ora lo uso solo io. La release è pubblica come esempio di cosa si può fare con i propri dati di salute e un assistente AI, non come servizio supportato: nessuna garanzia di supporto, aggiornamenti o continuità. Se vuoi usarlo con il tuo account, [scrivimi](https://github.com/AndreaBonn/LifeTrackByBonn/issues/new) prima di attivarlo: le letture del database hanno un limite giornaliero condiviso con l'app.
+
 - In mezzo non c'è nessun server di Life Tracker: il programma accede con il tuo account, legge solo i tuoi dati e segue le stesse regole di sicurezza dell'app.
 - **Di base legge soltanto.** La scrittura (aggiungere misure e voci del diario, segnare le dosi come prese) è spenta finché non la accendi, e anche allora ogni scrittura passa da un'anteprima e dal tuo sì. Non cancella mai niente.
 - Richiede Node.js 20 o successivo, su Linux o macOS (Windows tramite WSL).
@@ -214,7 +216,7 @@ Profilo, **Zona Pericolosa**, **Elimina Account**. Confermi due volte, la second
 
 ### Posso collegare un assistente AI?
 
-Sì, con LifeTracker MCP: vedi [sopra](#life-tracker-per-gli-assistenti-ai-mcp).
+Sì, in forma sperimentale, con LifeTracker MCP: vedi [sopra](#life-tracker-per-gli-assistenti-ai-mcp).
 
 ---
 

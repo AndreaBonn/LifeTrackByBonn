@@ -345,6 +345,8 @@ Chi tratta i tuoi dati, con quale base giuridica e per quanto tempo è scritto n
 
 ## 16. Life Tracker e gli assistenti AI (MCP)
 
+> **Stato: esempio, sviluppato per uso personale.** LifeTracker MCP è nato per collegare Life Tracker al mio assistente personale e per ora lo uso solo io. La release è pubblica come esempio di cosa si può fare con i propri dati di salute e un assistente AI, non come servizio supportato: nessuna garanzia di supporto, aggiornamenti o continuità. Se vuoi usarlo con il tuo account, [scrivimi](https://github.com/AndreaBonn/LifeTrackByBonn/issues/new) prima di attivarlo: le letture del database hanno un limite giornaliero condiviso con l'app.
+
 ### Cos'è
 
 LifeTracker MCP è un piccolo programma che gira sul tuo computer e permette a un assistente AI compatibile con MCP (Claude Code, Claude Desktop e altri) di rispondere a domande sui tuoi dati di Life Tracker. MCP è il protocollo con cui un assistente chiama strumenti esterni.
@@ -405,7 +407,7 @@ Chiede, in quest'ordine:
 |---|---|
 | `Email di LifeTracker` | la tua email di Life Tracker |
 | `Password` | la tua password (non compare mentre la scrivi) |
-| `Firebase apiKey` | the `apiKey` value in `https://personal-health-by-bonn.web.app/config/firebase-config.js` |
+| `Firebase apiKey` | il valore `apiKey` in `https://personal-health-by-bonn.web.app/config/firebase-config.js` |
 | `Firebase authDomain` | `personal-health-by-bonn.firebaseapp.com` |
 | `Firebase projectId` | `personal-health-by-bonn` |
 

@@ -179,7 +179,7 @@ Non c'è una roadmap pubblica: per votare una funzionalità apri una issue o agg
 - [ ] Funzionalità social (amici, sfide)
 - [ ] Integrazione dispositivi indossabili (Fitbit, Garmin, ecc.)
 
-Già disponibili: tema chiaro e scuro, insight incrociati, importazione CSV e assistenti AI tramite [LifeTracker MCP](./USER_GUIDE_IT.md#16-life-tracker-e-gli-assistenti-ai-mcp).
+Già disponibili: tema chiaro e scuro, insight incrociati, importazione CSV e assistenti AI tramite [LifeTracker MCP](./USER_GUIDE_IT.md#16-life-tracker-e-gli-assistenti-ai-mcp) (esempio sperimentale, sviluppato per uso personale).
 
 **Vuoi votare?** Apri una issue o contattami!
 

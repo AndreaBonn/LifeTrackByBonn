@@ -345,6 +345,8 @@ Who processes your data, on which legal basis and for how long is written in the
 
 ## 16. Life Tracker and AI assistants (MCP)
 
+> **Status: an example, built for personal use.** LifeTracker MCP was built to connect Life Tracker to my own assistant, and for now I am its only user. The release is public as an example of what you can do with your own health data and an AI assistant, not as a supported service: no guarantee of support, updates or continuity. If you want to use it with your account, [get in touch](https://github.com/AndreaBonn/LifeTrackByBonn/issues/new) before turning it on: database reads have a daily limit shared with the app.
+
 ### What it is
 
 LifeTracker MCP is a small program that runs on your computer and lets an MCP-compatible AI assistant (Claude Code, Claude Desktop and others) answer questions about your Life Tracker data. MCP is the protocol an assistant uses to call external tools.

@@ -143,6 +143,8 @@ Bringing data from another app? Use **Import a history** in the Vital Parameters
 
 An advanced, optional feature. **LifeTracker MCP** is a small program that runs on your computer and lets an MCP-compatible AI assistant (Claude Code, Claude Desktop and others) answer questions about your Life Tracker data: "how did my blood pressure go this month?", "which medicines did I take this week?".
 
+> **Status: an example, built for personal use.** LifeTracker MCP was built to connect Life Tracker to my own assistant, and for now I am its only user. The release is public as an example of what you can do with your own health data and an AI assistant, not as a supported service: no guarantee of support, updates or continuity. If you want to use it with your account, [get in touch](https://github.com/AndreaBonn/LifeTrackByBonn/issues/new) before turning it on: database reads have a daily limit shared with the app.
+
 - There is no Life Tracker server in between: the program signs in with your account, reads only your data and follows the same security rules as the app.
 - **Read-only by default.** Writing (adding measurements and diary entries, marking doses as taken) is off until you turn it on, and even then every write needs a preview and your yes. It never deletes anything.
 - Requires Node.js 20 or later, on Linux or macOS (Windows through WSL).
@@ -214,7 +216,7 @@ Profile, **Danger Zone**, **Delete Account**. You confirm twice, the second time
 
 ### Can I connect an AI assistant?
 
-Yes, with LifeTracker MCP: see [above](#life-tracker-for-ai-assistants-mcp).
+Yes, experimentally, with LifeTracker MCP: see [above](#life-tracker-for-ai-assistants-mcp).
 
 ---
 
