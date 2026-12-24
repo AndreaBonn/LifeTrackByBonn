@@ -31,9 +31,10 @@ Il modo migliore per fornire feedback è attraverso le **GitHub Issues**:
 
 Preferisci una conversazione più privata?
 
-- **Email** - Contattami tramite il mio [profilo GitHub](https://github.com/AndreaBonn)
-- **LinkedIn** - Connettiti con me professionalmente
-- **Social Media** - Trovami sui social
+- **Email** - andreabonacci95@protonmail.com
+- **GitHub** - [@AndreaBonn](https://github.com/AndreaBonn)
+
+Prima di scrivere dai un'occhiata alla [guida utente](./USER_GUIDE_IT.md): potrebbe già avere la risposta.
 
 ### Stella il Repository
 
@@ -136,7 +137,6 @@ Mi piacerebbe sapere come Life Tracker ti ha aiutato!
 
 ### Dove Condividere
 
-- GitHub Discussions (in arrivo)
 - Social media con hashtag `#LifeTrackerByBonn`
 - Messaggio diretto tramite profilo GitHub
 
@@ -156,7 +156,9 @@ Anche se il codice sorgente è privato, puoi comunque contribuire:
 
 ### Come Contribuire
 
-1. **Fai un fork di questo repository** (per modifiche alla documentazione)
+Questo repository contiene solo la documentazione (README, guida utente, politiche), quindi le pull request sono benvenute su quei file:
+
+1. **Fai un fork di questo repository**
 2. **Apporta le tue modifiche**
 3. **Invia una pull request**
 4. **Attendi la revisione**
@@ -165,20 +167,19 @@ Anche se il codice sorgente è privato, puoi comunque contribuire:
 
 ## Votazione Funzionalità
 
-Vuoi vedere quali funzionalità sono pianificate? Controlla la **roadmap** (in arrivo) e vota per le tue funzionalità preferite!
+Non c'è una roadmap pubblica: per votare una funzionalità apri una issue o aggiungi un pollice in su a una già aperta.
 
 ### Funzionalità Più Richieste
 
-- [ ] Modalità scura
 - [ ] Autenticazione a due fattori
 - [ ] App mobile (iOS/Android)
 - [ ] Integrazione Apple Health
-- [ ] Temi personalizzati
 - [ ] Condivisione dati con operatori sanitari
-- [ ] Analisi avanzate e insights AI
 - [ ] Pianificazione pasti con ricette
 - [ ] Funzionalità social (amici, sfide)
 - [ ] Integrazione dispositivi indossabili (Fitbit, Garmin, ecc.)
+
+Già disponibili: tema chiaro e scuro, insight incrociati, importazione CSV e assistenti AI tramite [LifeTracker MCP](./USER_GUIDE_IT.md#16-life-tracker-e-gli-assistenti-ai-mcp).
 
 **Vuoi votare?** Apri una issue o contattami!
 
@@ -206,6 +207,7 @@ Un ringraziamento speciale a tutti gli utenti che hanno fornito feedback e aiuta
 ## Link Rapidi
 
 - [README](./README_IT.md) - Scopri di più su Life Tracker
+- [Guida utente](./USER_GUIDE_IT.md) - Ogni sezione passo per passo
 - [Politica di Sicurezza](./SECURITY_IT.md) - Segnala vulnerabilità di sicurezza
 - [Licenza](./LICENSE.md) - Termini di utilizzo
 - [Apri l'App](https://personal-health-by-bonn.web.app) - Inizia a tracciare la tua salute!
@@ -216,7 +218,7 @@ Un ringraziamento speciale a tutti gli utenti che hanno fornito feedback e aiuta
 
 ---
 
-**Ultimo aggiornamento:** Gennaio 2025
+**Ultimo aggiornamento:** Dicembre 2026
 
 **© 2025-2026 Andrea Bonacci - Tutti i diritti riservati**
 

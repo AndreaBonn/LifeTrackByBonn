@@ -31,9 +31,10 @@ The best way to provide feedback is through **GitHub Issues**:
 
 Prefer a more private conversation?
 
-- **Email** - Contact me through my [GitHub profile](https://github.com/AndreaBonn)
-- **LinkedIn** - Connect with me professionally
-- **Social Media** - Find me on social platforms
+- **Email** - andreabonacci95@protonmail.com
+- **GitHub** - [@AndreaBonn](https://github.com/AndreaBonn)
+
+Before writing, check the [user guide](./USER_GUIDE.md): it may already answer.
 
 ### Star the Repository
 
@@ -136,7 +137,6 @@ I'd love to hear how Life Tracker has helped you!
 
 ### Where to Share
 
-- GitHub Discussions (coming soon)
 - Social media with hashtag `#LifeTrackerByBonn`
 - Direct message via GitHub profile
 
@@ -156,7 +156,9 @@ While the source code is private, you can still contribute:
 
 ### How to Contribute
 
-1. **Fork this repository** (for documentation changes)
+This repository contains only the documentation (README, user guide, policies), so pull requests are welcome on those files:
+
+1. **Fork this repository**
 2. **Make your changes**
 3. **Submit a pull request**
 4. **Wait for review**
@@ -165,20 +167,19 @@ While the source code is private, you can still contribute:
 
 ## Feature Voting
 
-Want to see what features are planned? Check out the **roadmap** (coming soon) and vote for your favorite features!
+There is no public roadmap: to vote for a feature, open an issue or add a thumbs-up to an existing one.
 
 ### Most Requested Features
 
-- [ ] Dark mode
 - [ ] Two-factor authentication
 - [ ] Mobile app (iOS/Android)
 - [ ] Apple Health integration
-- [ ] Custom themes
 - [ ] Data sharing with healthcare providers
-- [ ] Advanced analytics and AI insights
 - [ ] Meal planning with recipes
 - [ ] Social features (friends, challenges)
 - [ ] Wearable device integration (Fitbit, Garmin, etc.)
+
+Already available: light and dark theme, cross-metric insights, CSV import, and AI assistants through [LifeTracker MCP](./USER_GUIDE.md#16-life-tracker-and-ai-assistants-mcp).
 
 **Want to vote?** Open an issue or contact me!
 
@@ -206,6 +207,7 @@ Special thanks to all users who have provided feedback and helped improve Life T
 ## Quick Links
 
 - [README](./README.md) - Learn more about Life Tracker
+- [User Guide](./USER_GUIDE.md) - Every section step by step
 - [Security Policy](./SECURITY.md) - Report security vulnerabilities
 - [License](./LICENSE.md) - Terms of use
 - [Open the App](https://personal-health-by-bonn.web.app) - Start tracking your health!
@@ -216,7 +218,7 @@ Special thanks to all users who have provided feedback and helped improve Life T
 
 ---
 
-**Last updated:** January 2025
+**Last updated:** December 2026
 
 **© 2025-2026 Andrea Bonacci - All Rights Reserved**
 

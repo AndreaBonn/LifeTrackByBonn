@@ -34,8 +34,18 @@ The **web application** available at [personal-health-by-bonn.web.app](https://p
 - Use the application for commercial purposes without written authorization
 - Attempt to extract, copy, or replicate the application's functionality
 - Create competing products or services based on Life Tracker
-- Use automated tools to scrape or extract data from the application
+- Use automated tools to scrape or extract data from the application, other than LifeTracker MCP used as described below
 - Violate the terms of service or misuse the application
+
+### LifeTracker MCP
+
+"LifeTracker MCP" is the `lifetracker-mcp.mjs` file published in the releases of [this repository](https://github.com/AndreaBonn/LifeTrackByBonn/releases), which lets an AI assistant read, and optionally write, your own data in the application.
+
+**You MAY** download it and run unmodified copies on your own devices, free of charge, for personal non-commercial purposes, with your own account. You may read the file to check what it does before running it.
+
+**You may NOT** modify, redistribute, sell or sublicense it, or use it to access data that is not yours.
+
+The disclaimer below applies to LifeTracker MCP as it applies to the application.
 
 ---
 
@@ -43,13 +53,15 @@ The **web application** available at [personal-health-by-bonn.web.app](https://p
 
 THE APPLICATION IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.
 
+LIFE TRACKER IS NOT A MEDICAL DEVICE. ITS CLASSIFICATIONS, INSIGHTS AND REMINDERS ARE GENERAL INFORMATION AND DO NOT REPLACE THE ADVICE OF A DOCTOR.
+
 IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF, OR IN CONNECTION WITH THE APPLICATION OR THE USE OR OTHER DEALINGS IN THE APPLICATION.
 
 ---
 
 ## Privacy
 
-Your privacy is important. Life Tracker does not sell or share your personal data with third parties. All data is stored securely using Firebase services and is accessible only to you.
+Your privacy is important. Life Tracker does not sell or share your personal data with third parties. All data is stored securely using Firebase services and each account can read only its own data. The administrator receives only account notices (name and email at sign-up and deletion) and aggregate usage counts, as described in the Security Policy.
 
 For more information, see the [Security Policy](./SECURITY.md).
 
@@ -70,13 +82,15 @@ Life Tracker uses the following third-party services and libraries:
 
 - **Firebase** (Google LLC) - Backend services
 - **Chart.js** - Data visualization
-- **Google Fit API** - Fitness data synchronization
-- **Telegram Bot API** - Notifications
+- **Firebase Cloud Messaging** - Push reminders
+- **Telegram Bot API** - Administrator notifications
+- **Model Context Protocol SDK** - LifeTracker MCP
+- **[exercises-dataset](https://github.com/hasaneyldrm/exercises-dataset)** (MIT) - Text of the exercise catalogue
 
 Each of these services and libraries is subject to its own license and terms of use.
 
 ---
 
-**Last updated:** January 2025
+**Last updated:** December 2026
 
 **© 2025-2026 Andrea Bonacci - All Rights Reserved**

@@ -4,11 +4,11 @@
 
 **Your health, all in one place**
 
-[![Open the App](https://img.shields.io/badge/OPEN_LIFE_TRACKER-4285F4?style=for-the-badge&logo=google-chrome&logoColor=white&labelColor=1a73e8)](https://personal-health-by-bonn.web.app) &nbsp; [![Try the Demo](https://img.shields.io/badge/TRY_THE_DEMO-14957F?style=for-the-badge&logo=googlechrome&logoColor=white)](https://personal-health-by-bonn.web.app)
+[![Open the App](https://img.shields.io/badge/OPEN_LIFE_TRACKER-4285F4?style=for-the-badge&logo=google-chrome&logoColor=white&labelColor=1a73e8)](https://personal-health-by-bonn.web.app) &nbsp; [![Try the Demo](https://img.shields.io/badge/TRY_THE_DEMO-14957F?style=for-the-badge&logo=googlechrome&logoColor=white)](https://personal-health-by-bonn.web.app) &nbsp; [![User Guide](https://img.shields.io/badge/USER_GUIDE-294870?style=for-the-badge)](./USER_GUIDE.md)
 
-<sub>No sign-up needed: open the app and tap <b>Try the demo</b> on the login screen.</sub>
+<sub>No sign-up needed for the demo: open the app and tap <b>Try the demo</b> on the sign-in screen.</sub>
 
-Installable as app &nbsp;·&nbsp; Cloud sync &nbsp;·&nbsp; Works offline
+Installable as app &nbsp;·&nbsp; Cloud sync &nbsp;·&nbsp; Works offline &nbsp;·&nbsp; Light and dark theme
 
 [![Versione Italiana](https://img.shields.io/badge/🇮🇹_Versione_Italiana-009246?style=flat-square)](./README_IT.md) &nbsp; [![Security Policy](https://img.shields.io/badge/Security-green?style=flat-square)](./SECURITY.md)
 
@@ -19,10 +19,10 @@ Installable as app &nbsp;·&nbsp; Cloud sync &nbsp;·&nbsp; Works offline
 ## Table of Contents
 
 - [What is Life Tracker](#what-is-life-tracker)
-- [What it's for](#what-its-for)
 - [Screenshots](#screenshots)
-- [How to use it](#how-to-use-it)
+- [Getting started](#getting-started)
 - [Key features](#key-features)
+- [Life Tracker for AI assistants (MCP)](#life-tracker-for-ai-assistants-mcp)
 - [Technologies](#technologies)
 - [Privacy and security](#privacy-and-security)
 - [FAQ](#faq)
@@ -33,39 +33,19 @@ Installable as app &nbsp;·&nbsp; Cloud sync &nbsp;·&nbsp; Works offline
 
 ## What is Life Tracker
 
-**Life Tracker** is a free and comprehensive Progressive Web App (PWA) for personal health monitoring. Track your weight, sleep, calories, steps, vital parameters, meals, and medications in one application, accessible from any device with no installation required.
+**Life Tracker** is a free web app for personal health monitoring. Weight, body measurements, sleep, heart rate, glucose, blood pressure, meals, water and vices, workouts, steps, calories and medicines live in one application, on any device, with nothing to install from a store.
 
-Every piece of data you enter is automatically analyzed to provide **personalized insights**, **correlations between your habits**, and **concrete suggestions** to improve your well-being.
+What you enter is analysed for you: trends, plateaus, comparisons between periods and relationships between your habits (for example sleep and weight). You can print a summary for your doctor, get push reminders for your medicines and, if you want, ask an AI assistant about your own data.
+
+This repository holds the documentation of the app: the source code is private. Every section is explained step by step in the **[user guide](./USER_GUIDE.md)**.
+
+> Life Tracker is a personal diary, not a medical device. Its classifications are general guidance and do not replace your doctor.
 
 <div align="center">
 
 <img src="./docs/assets/dashboard.png" alt="Life Tracker dashboard: weight tracking with trend chart, BMI, and insights" width="820">
 
 </div>
-
----
-
-## What it's for
-
-Life Tracker is designed for those who want to:
-
-- **Monitor their health** comprehensively and organized
-- **Achieve goals** for weight, fitness, and wellness
-- **Understand their habits** through automatic analysis and correlations
-- **Have everything in one place** without using separate apps for weight, sleep, calories, and steps
-- **Sync data** with Google Fit for automatic tracking
-- **Visualize progress** with clear and interactive charts
-- **Receive suggestions** personalized based on their data
-
-### Why it's useful
-
-- **Everything in one place** - no more switching between different apps
-- **Automatic insights** - the app analyzes your data and shows you patterns you wouldn't spot on your own
-- **Clear charts** - visualize trends over time with filters for week, month, or year
-- **Concrete goals** - set target weight, daily calories, steps, and sleep hours
-- **Google Fit sync** - data from your phone arrives automatically
-- **Works everywhere** - on smartphones, tablets, and desktops, even offline
-- **Free and unlimited** - no subscription, no ads
 
 ---
 
@@ -91,202 +71,114 @@ Life Tracker is designed for those who want to:
 
 ---
 
-## How to use it
+## Getting started
 
-### Try it first, without an account
+1. **Try it without an account.** Open **[personal-health-by-bonn.web.app](https://personal-health-by-bonn.web.app)** and tap **Try the demo** ("Prova la demo" if the app opens in Italian). You get the whole app filled with sample data: add, edit and delete whatever you like. Nothing leaves your browser tab and everything disappears when you close it. The banner at the top has **Exit demo** and **Sign up**.
+2. **Sign up** with email and password, then open the link in the verification email.
+3. **Install it** (optional, recommended on a phone): on Android choose **Install app** from the Chrome menu, on iPhone use Share > **Add to Home Screen** in Safari, on a computer click the install icon in the address bar. On iPhone medicine reminders work only from the installed app.
+4. **Fill in your profile** from the profile menu: date of birth, gender, activity level, medical conditions. In the weight tab set height, target weight and target date. From these the app computes BMI and your daily calorie need.
+5. **Start logging.** The app has six tabs: **Today**, **Body Weight**, **Vital Parameters**, **Diet**, **Workout**, **Medicines**. Weight, glucose, blood pressure and burned calories keep one record per day: a second value for the same day asks whether to replace the first.
+6. **Hide what you do not use** with **Reorder and hide sections**, in every tab except Today.
 
-Want to see if Life Tracker is for you before signing up? Open **[personal-health-by-bonn.web.app](https://personal-health-by-bonn.web.app)** and tap **Try the demo** ("Prova la demo" if the app opens in Italian) on the login screen. You get the whole app filled with sample data: weight, sleep, workouts, meals, medicines, insights. Add, edit and delete whatever you like. Nothing leaves your browser tab and everything disappears when you close it. When you are convinced, leave the demo and create your account.
-
-### Sign up
-
-Go to **[personal-health-by-bonn.web.app](https://personal-health-by-bonn.web.app)**, create an account with email and password, and verify your email.
-
-### Complete your profile
-
-Enter your name, date of birth, gender, physical activity level, and target weight. The app automatically calculates your daily caloric needs (TDEE).
-
-### Set your goals
-
-Define:
-- **Target weight** - the weight you want to reach
-- **Daily calories** - calorie goal based on your TDEE
-- **Daily steps** - how many steps you want to take each day
-- **Sleep hours** - how much you want to sleep each night
-
-The app will use these values to color-code charts and give you real-time feedback.
-
-### Start logging your data
-
-Every day you can record:
-
-- **Body weight** - with complete history and BMI calculation
-- **Sleep hours** - with hours/minutes picker or precise bedtime and wake-up times
-- **Calories consumed** - with surplus/deficit calculation vs TDEE
-- **Steps taken** - with personalized goal
-- **Blood pressure, heart rate, glucose** - vital parameters with dedicated charts
-- **Water, coffee, alcohol, cigarettes** - daily counters with statistics
-- **Meals consumed** - food diary with weight, quantity, and calories
-- **Medications taken** - reminders with automatic renewal every 3 months
-
-### Connect Google Fit (optional)
-
-From the settings section, you can connect your Google Fit account. From that moment on, **weight, steps, calories, sleep, glucose, blood pressure, heart rate, and workouts** will sync automatically in both directions.
-
-### Read your insights
-
-The app automatically analyzes your data and shows you:
-- **Personalized suggestions** based on your progress
-- **Correlations between habits** (e.g., "you sleep better on days when you walk more")
-- **Comparisons with previous periods** (weeks and months)
-- **Advanced analysis** across 7 categories for sleep
+Bringing data from another app? Use **Import a history** in the Vital Parameters tab (CSV, see the [guide](./USER_GUIDE.md#12-importing-and-exporting)).
 
 ---
 
 ## Key features
 
-### Body weight
+### Today
 
-- Complete history with trend chart
-- Monthly calendar with color coding (green = improvement, red = moving away from goal)
-- Automatic BMI (Body Mass Index) calculation
-- Target weight setting with goal date
-- Edit and delete historical data
+- What you logged today, with quick entry
+- A weekly digest of your week
+- A **consistency heatmap** of the last 12 months: one square per day, darker when you logged more metrics
 
-### Advanced sleep
+### Body weight and measurements
 
-- Log hours slept with intuitive hours/minutes picker
-- Or enter precise bedtime and wake-up times
-- Insight system across **7 categories**:
-  - Schedule patterns
-  - Perceived quality
-  - Consistency
-  - Correlations with other data (weight, calories)
-  - Personalized recommendations
-  - Trends over time
-  - Weekly comparisons
+- Trend chart with week, month and year filters, monthly calendar coloured by progress towards your target
+- BMI with category and ideal range, target weight with target date
+- Advanced analysis: weekly analysis, monthly trend, speed of progress, plateau detection
+- **Body measurements**: waist, neck and hip, with waist-to-height ratio and estimated body fat
+- **Cross-metric insights**: sleep and weight, steps and blood pressure, alcohol and sleep, calories and weight, steps and glucose, shown only when your data supports them
 
 ### Vital parameters
 
-- **Blood pressure** - with automatic classification (optimal, normal, hypertension)
-- **Heart rate** - with daily and aggregated charts
-- **Glucose** - with categories (low, normal, prediabetes, diabetes)
-- Dedicated charts for each parameter
-- Complete history with edit capability
+- **Sleep**: hours and minutes, or bedtime and wake-up time, with quality and insights on schedule, consistency and trends
+- **Heart rate**: several readings per day, daily average and min/max charts
+- **Glucose** and **blood pressure**: classification of each reading and full history
+- **Alert thresholds**: your own minimum and maximum for glucose, systolic, diastolic and weight, with a warning when a value falls outside
+- **Summary for your doctor**: a printable report of a period you choose, which you can also save as PDF
 
-### Calories and TDEE
+### Diet
 
-- Automatic **TDEE** (Total Daily Energy Expenditure) calculation based on your profile
-- Daily calorie intake tracking
-- Insights on **caloric surplus and deficit**
-- Simple mode (total only) or detailed mode (rest + activity)
-- Charts with personalized goal
+- **Meal plan**: weekly plan with alternatives for each meal, ingredients and calories
+- **Food diary**: what you actually ate, with weight, quantity and calories
+- **Water and vices**: daily counters for water, coffee, cigarettes and alcohol, with averages and charts
 
-### Meal plan and diary
+### Workout
 
-- **Weekly plan** - create alternatives for breakfast, snacks, lunch, and dinner
-- **Food diary** - log what you actually eat with weight, quantity, and calories
-- **Detailed ingredients** - add precise amounts for each alternative
-- **CSV export** - export complete meal plan
+- **Exercise catalogue**: 1,324 exercises with text instructions in Italian or English, search with suggestions as you type, filters, favourites
+- **Workout plans** by day of the week, with sets, repetitions and load
+- **Live training session**: start from a plan, log each set, resume it later or from another device; the screen stays on while you train
+- **Progression suggestions**: next load, stall detection, deload
+- **Completed workouts** for any other sport, one history together with your sessions
+- **Daily steps** with goal and estimated distance, **burned calories** with daily calorie need and the deficit or surplus needed to reach your target
 
-### Detailed diet
+### Medicines
 
-- Daily counters for:
-  - **Water** (glasses or liters)
-  - **Coffee** (cups)
-  - **Alcohol** (units)
-  - **Cigarettes** (number)
-- Weekly and monthly statistics
-- Trend charts over time
+- Medicines with dosage, time, notes, doctor and a schedule (every 8 hours, daily, every X days, weekly, monthly), planned for the next 3 months
+- **Push reminders**, even with the app closed, with **Taken** and **Snooze 10 min** right in the notification
+- **Taken** and **Undo** on every dose, and the next medicine highlighted at the top
 
-### Physical activity
+### Your data
 
-- **Daily steps** with personalized goal
-- **Workout plans** customized by day of the week
-- **Completed workouts log** with sport, duration, and notes
-- Automatic sync with Google Fit
+- **CSV export** in every section, **CSV import** of weight, glucose, blood pressure, steps and calories
+- Account deletion from the profile, with all its data
+- **Italian and English**, switched instantly
+- **Light, dark or automatic theme**
+- **Works offline**: what you enter without a connection is sent when it comes back
 
-### Medications
+---
 
-- Medication reminders with dosage, frequency, and time
-- **Automatic renewal every 3 months** - never forget to restock your medications
-- Notifications when a medication is about to expire
-- Complete history with start and end dates
+## Life Tracker for AI assistants (MCP)
 
-### Smart insights
+An advanced, optional feature. **LifeTracker MCP** is a small program that runs on your computer and lets an MCP-compatible AI assistant (Claude Code, Claude Desktop and others) answer questions about your Life Tracker data: "how did my blood pressure go this month?", "which medicines did I take this week?".
 
-The analysis engine identifies:
-- **Patterns in your habits** (e.g., "you sleep less on weekends")
-- **Correlations between different data** (e.g., "you weigh less when you walk more")
-- **Comparisons between periods** (current week vs previous, current month vs previous)
-- **Personalized suggestions** based on your progress
+- There is no Life Tracker server in between: the program signs in with your account, reads only your data and follows the same security rules as the app.
+- **Read-only by default.** Writing (adding measurements and diary entries, marking doses as taken) is off until you turn it on, and even then every write needs a preview and your yes. It never deletes anything.
+- Requires Node.js 20 or later, on Linux or macOS (Windows through WSL).
 
-### Google Fit
+```bash
+mkdir -p ~/.local/share/lifetracker-mcp && cd ~/.local/share/lifetracker-mcp
+curl -LO https://github.com/AndreaBonn/LifeTrackByBonn/releases/latest/download/lifetracker-mcp.mjs
+curl -LO https://github.com/AndreaBonn/LifeTrackByBonn/releases/latest/download/lifetracker-mcp.mjs.sha256
+sha256sum -c lifetracker-mcp.mjs.sha256      # macOS: shasum -a 256 -c lifetracker-mcp.mjs.sha256
+node lifetracker-mcp.mjs init                # asks for your email, password and the project values
+```
 
-- **Bidirectional** sync of:
-  - Body weight
-  - Daily steps
-  - Calories burned
-  - Sleep hours
-  - Glucose
-  - Blood pressure
-  - Heart rate
-  - Completed workouts
-- Secure OAuth 2.0 authorization
-- Automatic data updates
-
-### Telegram
-
-- Connect your Telegram account to receive:
-  - **Weekly report** with your progress
-  - **Monthly report** with detailed analysis
-- Automatic notifications via bot
-
-### Customization
-
-- **Choose which sections to display** - hide the ones you don't use
-- **Reorder tabs** - organize the interface as you prefer
-- **Instant language switch** - Italian and English with one click
-- **Modern theme** - responsive and mobile-first design
-
-### Data export
-
-- Export all your data in **CSV** format
-- Complete backup for each section
-- Compatible with Excel, Google Sheets, and other software
-
-### PWA - Installable and offline
-
-- **Add to home screen** on your phone just like a native app
-- **Works even without internet connection** thanks to Service Worker
-- **Automatic updates** when you come back online
+The values `init` asks for, how to register it in Claude Code or Claude Desktop, the questions to try, turning writing on and the risks to know before using it with health data are in **[chapter 16 of the user guide](./USER_GUIDE.md#16-life-tracker-and-ai-assistants-mcp)**.
 
 ---
 
 ## Technologies
 
-Life Tracker is built with modern and reliable technologies:
-
-- **Frontend**: Vanilla JavaScript, HTML5, CSS3 (no framework, maximum speed)
-- **Backend**: Firebase (Firestore, Authentication, Cloud Functions, Hosting)
-- **Charts**: Chart.js for interactive visualizations
-- **APIs**: Google Fit API for fitness sync, Telegram Bot API for notifications
-- **Architecture**: PWA with Service Worker for offline support
-- **Security**: Advanced Firestore rules, Firebase authentication, data validation
+- **Frontend**: Vanilla JavaScript, HTML5, CSS3, no framework and no build step
+- **Backend**: Firebase (Firestore, Authentication, Cloud Functions, Hosting, Cloud Messaging for push)
+- **Charts**: Chart.js
+- **Architecture**: installable PWA with Service Worker and offline persistence
+- **Security**: Firestore security rules with per-user isolation and data validation
+- **MCP server**: Node.js, a single file with no dependencies to install
 
 ---
 
 ## Privacy and security
 
-Your privacy is fundamental:
+- **User isolation** - each account can read and write only its own data, enforced by the database rules
+- **Encryption** - data travels over HTTPS and is encrypted at rest by Firebase, in European data centers
+- **No sharing** - your data is never sold, shared or used for advertising
+- **Medicine names stay private** - push reminders carry only opaque ids; the name is shown by your device
+- **Deletion** - you can delete your account and all its data from the profile
 
-- **Encrypted data** - all data is protected by Firebase
-- **User isolation** - each user sees only their own data
-- **Secure authentication** - Firebase Authentication with email and password
-- **Security rules** - Firestore Security Rules prevent unauthorized access
-- **No sharing** - your data is never sold or shared with third parties
-- **Automatic backup** - data is saved in the cloud and synced across all devices
-
-For more details, see the [Security Policy](./SECURITY.md).
+For details, see the [Security Policy](./SECURITY.md).
 
 ---
 
@@ -294,42 +186,44 @@ For more details, see the [Security Policy](./SECURITY.md).
 
 ### Is it really free?
 
-Yes, Life Tracker is **completely free** and unlimited. No subscriptions, in-app purchases, or ads.
+Yes. No subscriptions, in-app purchases or ads. Donations are welcome and entirely optional.
 
 ### Do I need to install anything?
 
-No, Life Tracker is a **Progressive Web App** - it works directly in the browser. However, you can add it to your phone's home screen to use it like a native app.
+No, it works in the browser. You can add it to your home screen to use it like an app, and on iPhone you need to for medicine reminders.
 
 ### Does it work offline?
 
-Yes, thanks to the **Service Worker** you can use Life Tracker even without an internet connection. Data will sync automatically when you come back online.
+Yes, after the first online visit. What you enter offline is kept on the device and synced when you are back online. Signing in, enabling reminders and deleting the account need a connection.
 
 ### Can I use it on multiple devices?
 
-Yes, your data is saved in the cloud and **automatically synced** across all devices where you log in with the same account.
+Yes, your data is saved in your account and appears on every device where you sign in. Turn reminders on separately on each device.
 
-### How does Google Fit sync work?
+### Does it sync with Google Fit?
 
-You connect your Google Fit account from settings and authorize access. From that moment on, data is synced **automatically in both directions**.
+No longer: the Google Fit integration was removed. Data synced in the past stays in your account. To bring in data from other apps, use the CSV import.
 
 ### Can I export my data?
 
-Yes, you can export all your data in **CSV** format for each section of the app.
+Yes, every section has an **Export CSV** button.
 
-### Is it secure?
+### How do I delete my account?
 
-Yes, Life Tracker uses **Firebase** for authentication and database, with advanced security rules that prevent unauthorized access. Your data is **encrypted and protected**.
+Profile, **Danger Zone**, **Delete Account**. You confirm twice, the second time with your password. Everything is deleted and it cannot be undone.
+
+### Can I connect an AI assistant?
+
+Yes, with LifeTracker MCP: see [above](#life-tracker-for-ai-assistants-mcp).
 
 ---
 
 ## Support
 
-Have questions, suggestions, or found a bug?
-
-- **Feedback**: See the [Feedback Guide](./FEEDBACK.md) for all the ways to provide feedback
-- **Email**: Contact me through my GitHub profile
-- **Bugs**: Open an issue on this repository
-- **Star**: Leave a star if Life Tracker has been useful to you!
+- **User guide**: [USER_GUIDE.md](./USER_GUIDE.md), every section step by step
+- **Bugs and ideas**: open an [issue](https://github.com/AndreaBonn/LifeTrackByBonn/issues/new); the [Feedback Guide](./FEEDBACK.md) says what to include
+- **Security issues**: do not open a public issue, see the [Security Policy](./SECURITY.md)
+- **Star**: leave a star if Life Tracker has been useful to you!
 
 ---
 
@@ -339,15 +233,16 @@ Have questions, suggestions, or found a bug?
 
 ### License
 
-The source code of Life Tracker is **private** and not publicly distributed. However, the use of the web application is **completely free** for personal use.
+The source code of Life Tracker is **private** and not publicly distributed. The web application is **free** for personal use, and LifeTracker MCP can be run in unmodified copies for personal use with your own account.
 
 **What you can do:**
 - Use the app for free for personal purposes
+- Run LifeTracker MCP on your own computer with your own account
 - Share the link with friends and family
 - Suggest improvements and new features
 
 **What you cannot do:**
-- Copy, modify, or distribute the source code
+- Copy, modify, or distribute the source code or LifeTracker MCP
 - Create derivative versions or clones of the application
 - Use the app for commercial purposes without authorization
 

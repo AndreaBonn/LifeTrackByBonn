@@ -17,7 +17,7 @@
 ### Authentication
 
 - **Firebase Authentication** - Industry-standard authentication system
-- **Email verification** - Required for account activation
+- **Email verification** - Requested at sign-up, with a link sent to your address
 - **Secure password storage** - Passwords are hashed and never stored in plain text
 - **Session management** - Automatic session expiration and secure token handling
 
@@ -52,8 +52,8 @@
 Life Tracker collects only the data you explicitly provide:
 
 - **Account information**: Email, name, profile details
-- **Health data**: Weight, sleep, calories, steps, vital parameters, meals, medications
-- **Usage data**: Timestamps, device information (for sync purposes)
+- **Health data**: Weight, body measurements, sleep, heart rate, glucose, blood pressure, calories, steps, workouts and training sessions, meals, water and vices, medicines
+- **Usage data**: Timestamps of your entries and, if you enable reminders, a push token for each device
 
 ### What we DON'T collect
 
@@ -62,21 +62,32 @@ Life Tracker collects only the data you explicitly provide:
 - We do NOT use your data for advertising
 - We do NOT share your data without your consent
 
+The data controller, the legal basis and the retention periods are in the [Privacy Policy](https://personal-health-by-bonn.web.app/privacy-policy.html) of the app. Sign-up requires explicit consent to the processing of health data (GDPR art. 9).
+
 ### Data storage
 
 - All data is stored in **Firebase Firestore** (Google Cloud)
 - Data is stored in **European data centers** (region: europe-west1)
 - Data is **encrypted at rest** and **in transit**
-- You can **export** or **delete** your data at any time
+- You can **export** each section as CSV and **delete** your account with all its data at any time (Profile, Danger Zone, Delete Account)
 
-### Third-party integrations
+### Third-party services
 
-Life Tracker integrates with:
+- **Firebase (Google)** - authentication, database, hosting and the delivery of push notifications
+- **Push reminders** (optional) - only if you turn them on. The notification carries opaque ids, never the medicine name: your device shows the name from its local copy
+- **Telegram** - used only by the administrator: when an account is created or deleted, the administrator receives a message with its name and email, plus weekly and monthly reports with aggregate usage counts (for example how many weights were logged). No health values are sent
+- **Google Fit** - the integration has been removed. Data synced in the past stays in your account like any other entry; no new data is exchanged with Google Fit
 
-- **Google Fit** (optional) - Only if you explicitly authorize it
-- **Telegram** (optional) - Only if you provide your bot token and chat ID
+### LifeTracker MCP (AI assistants)
 
-These integrations are **opt-in** and can be disconnected at any time.
+LifeTracker MCP is an optional program you run on your own computer to let an AI assistant read your data (see the [user guide](./USER_GUIDE.md#16-life-tracker-and-ai-assistants-mcp)).
+
+- It signs in with **your own account** and goes through the same security rules as the app: it cannot read anyone else's data.
+- It talks only to Firebase. There is no Life Tracker server in between.
+- It is **read-only by default**. Writing is enabled only by an explicit setting, every write needs a preview built by the program and your approval, and it never deletes documents.
+- Your password is stored **in plain text** in a credentials file readable only by your user (permissions `600`). The program refuses to start if the file or its folder is readable by others, and never prints the password, the email or tokens.
+- Each release publishes a SHA-256 fingerprint: check it before running the file.
+- What the program reads is sent to the AI assistant you use, under its provider's terms. An assistant that can also send email or browse the web could be tricked into leaking it: keep confirmation on for those tools.
 
 ---
 
@@ -87,7 +98,7 @@ If you discover a security vulnerability in Life Tracker, please report it respo
 ### How to report
 
 1. **DO NOT** open a public issue on GitHub
-2. **Contact me directly** via GitHub profile or email
+2. **Contact me directly** at andreabonacci95@protonmail.com
 3. **Provide details**: Description, steps to reproduce, potential impact
 4. **Wait for response**: I will acknowledge your report within 48 hours
 
@@ -131,7 +142,7 @@ Life Tracker implements the following security measures:
 - [x] Regular dependency updates
 - [x] Secure password storage (hashed)
 - [x] Session management and automatic expiration
-- [x] European data centers (GDPR compliant)
+- [x] European data centers (europe-west1)
 - [x] Data export and deletion capabilities
 
 ---
@@ -153,7 +164,7 @@ Users are automatically updated when they reload the application (PWA auto-updat
 
 Life Tracker is designed with privacy and security in mind:
 
-- **GDPR compliant** - Data stored in European data centers
+- **Data in Europe** - Data stored in European data centers
 - **Data portability** - Export your data in CSV format
 - **Right to deletion** - Delete your account and all data at any time
 - **Transparency** - Clear information about data collection and usage
@@ -165,7 +176,7 @@ Life Tracker is designed with privacy and security in mind:
 For security-related questions or concerns:
 
 - **GitHub**: [@AndreaBonn](https://github.com/AndreaBonn)
-- **Security issues**: Contact me directly via GitHub profile
+- **Security issues**: andreabonacci95@protonmail.com
 
 For general support, see the [README](./README.md).
 
@@ -179,7 +190,7 @@ If you have reported a vulnerability and would like to be acknowledged, please l
 
 ---
 
-**Last updated:** January 2025
+**Last updated:** December 2026
 
 **© 2025-2026 Andrea Bonacci - All Rights Reserved**
 
